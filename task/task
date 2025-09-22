@@ -1,0 +1,35 @@
+Phase 1: Setup & UI  -done
+
+Project structure বানানো - done
+
+HTML structure: header, main, footer
+
+Navbar: Logo + Search + Cart
+
+Product grid section তৈরি করা
+
+Basic CSS লেখা
+
+Responsive design implement করা
+
+Phase 2: Load & Display Products
+7. products.json fetch করা
+8. Product cards render করা (image, title, price, category, Add to Cart)
+9. Optional: Rating stars show করা
+
+Phase 3: Search & Filter
+10. Search bar implement করা
+11. Category filter implement করা
+12. Sort dropdown implement করা
+
+Phase 4: Cart Functionality
+13. Add to Cart button
+14. Cart display (modal/sidebar)
+15. Remove from Cart
+16. Update quantity
+17. LocalStorage save & restore
+
+Phase 5: Bonus / Optional
+18. Product details modal
+19. Fake Checkout page
+20. Animations & Hover effects
