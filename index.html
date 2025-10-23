@@ -17,9 +17,9 @@
 
 
     <style>
-        .active{
+        .active {
             background: linear-gradient(to right, #004d40, #00695c, #26a69a);
-           color: white;
+            color: white;
         }
     </style>
 </head>
@@ -30,7 +30,9 @@
         <nav>
             <div class="logo"><span class="logo-g">O</span>RNA</div>
             <div><input placeholder="Search" type="text"></div>
-            <div><i class="fa-solid fa-cart-flatbed"></i></div>
+            <div id="cart-details" style="position: relative;"><i style="display: flex"
+                    class="fa-solid fa-cart-flatbed"> <span id="cart"
+                        style="position: absolute; bottom: 20px; right: -10px;"></span> </i></div>
         </nav>
         <section class="hero">
             <div class="container hero-content">
@@ -59,6 +61,17 @@
 
         </section>
     </main>
+    <div id="cart-modal" class="modal">
+        <h1>hello</h1>
+        <div class="modal-content">
+            <h3>My Cart</h3>
+            <div id="cart-items">
+                <button id="close-modal">Close</button>
+            </div>
+        </div>
+    </div>
+
+
     <footer></footer>
 
 
